@@ -1,0 +1,2982 @@
+{
+  "timestamp": 1782838113,
+  "results": [
+    {
+      "arribo": {
+        "anden": null,
+        "orden": 0,
+        "equipo": null,
+        "nombre": "Retiro (LGM)",
+        "parada": true,
+        "salida": {
+          "programada": "2026-06-30T17:00:00.000Z"
+        },
+        "idPunto": 4311,
+        "llegada": {},
+        "idElemento": 332,
+        "programada": true,
+        "segundos": 688
+      },
+      "servicio": {
+        "numero": 3573,
+        "ramal": {
+          "id": 9,
+          "nombre": "Retiro-J.L. Suárez",
+          "tolerancia": 359,
+          "cabeceraFinal": {
+            "id": 190,
+            "nombre": "J.L. Suárez",
+            "nombreCorto": "J. L. Suarez"
+          },
+          "cabeceraInicial": {
+            "id": 332,
+            "nombre": "Retiro (LGM)",
+            "nombreCorto": "Retiro (LGM)"
+          }
+        },
+        "gerencia": {
+          "id": 5,
+          "nombre": "Mitre"
+        },
+        "cancelacion": {
+          "idPunto": "",
+          "usuario": {
+            "id": 2768,
+            "email": "danielh.rodriguez@trenesargentinos.gob.ar",
+            "login": null,
+            "active": 1,
+            "legajo": "3974",
+            "logout": false,
+            "last_name": "Rodriguez",
+            "first_name": "Hugo Daniel"
+          },
+          "createdAt": "2026-06-30T15:44:25.391Z"
+        },
+        "equipo": null,
+        "oculto": false,
+        "sentido": 1,
+        "tipo": {
+          "id": 1,
+          "nombre": "Normal",
+          "programado": true,
+          "clasificacion": {
+            "id": 1,
+            "nombre": "Pasajeros"
+          },
+          "subclasificacion": 1
+        },
+        "leyenda": null,
+        "location": null,
+        "id": "2912264c-9d07-4db3-ab4d-d765f5eda130",
+        "desde": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": null,
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:00:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": null,
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:00:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "estado": {
+            "id": 40,
+            "nombre": "Cancelado"
+          }
+        },
+        "hasta": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          }
+        },
+        "estaciones": [
+          {
+            "anden": null,
+            "orden": 0,
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:00:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true,
+            "segundos": 688
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1126,
+              "nombre": "1"
+            },
+            "orden": 18,
+            "tramo": {
+              "id": 3,
+              "orden": 283
+            },
+            "equipo": null,
+            "nombre": "3 de Febrero",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:11:00.000Z"
+            },
+            "idPunto": 4329,
+            "llegada": {
+              "programada": "2026-06-30T17:10:30.000Z"
+            },
+            "idElemento": 1,
+            "programada": true,
+            "segundos": 1318
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1127,
+              "nombre": "1"
+            },
+            "orden": 22,
+            "tramo": {
+              "id": 3,
+              "orden": 330
+            },
+            "equipo": null,
+            "nombre": "Ministro Carranza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:14:00.000Z"
+            },
+            "idPunto": 4332,
+            "llegada": {
+              "programada": "2026-06-30T17:13:30.000Z"
+            },
+            "idElemento": 272,
+            "programada": true,
+            "segundos": 1498
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1129,
+              "nombre": "1"
+            },
+            "orden": 28,
+            "tramo": {
+              "id": 3,
+              "orden": 398
+            },
+            "equipo": null,
+            "nombre": "Colegiales",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:17:00.000Z"
+            },
+            "idPunto": 4338,
+            "llegada": {
+              "programada": "2026-06-30T17:16:20.000Z"
+            },
+            "idElemento": 91,
+            "programada": true,
+            "segundos": 1668
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1131,
+              "nombre": "1"
+            },
+            "orden": 36,
+            "tramo": {
+              "id": 3,
+              "orden": 469
+            },
+            "equipo": null,
+            "nombre": "Belgrano R",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:21:00.000Z"
+            },
+            "idPunto": 4344,
+            "llegada": {
+              "programada": "2026-06-30T17:20:20.000Z"
+            },
+            "idElemento": 35,
+            "programada": true,
+            "segundos": 1908
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1185,
+              "nombre": "1"
+            },
+            "orden": 46,
+            "tramo": {
+              "id": 78,
+              "orden": 549
+            },
+            "equipo": null,
+            "nombre": "L. M. Drago",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:25:00.000Z"
+            },
+            "idPunto": 4257,
+            "llegada": {
+              "programada": "2026-06-30T17:24:30.000Z"
+            },
+            "idElemento": 236,
+            "programada": true,
+            "segundos": 2158
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1187,
+              "nombre": "1"
+            },
+            "orden": 53,
+            "tramo": {
+              "id": 78,
+              "orden": 603
+            },
+            "equipo": null,
+            "nombre": "Gral. Urquiza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:28:00.000Z"
+            },
+            "idPunto": 4264,
+            "llegada": {
+              "programada": "2026-06-30T17:26:30.000Z"
+            },
+            "idElemento": 150,
+            "programada": true,
+            "segundos": 2278
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1189,
+              "nombre": "1"
+            },
+            "orden": 62,
+            "tramo": {
+              "id": 78,
+              "orden": 676
+            },
+            "equipo": null,
+            "nombre": "Pueyrredón",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:31:00.000Z"
+            },
+            "idPunto": 4272,
+            "llegada": {
+              "programada": "2026-06-30T17:30:30.000Z"
+            },
+            "idElemento": 318,
+            "programada": true,
+            "segundos": 2518
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1191,
+              "nombre": "1"
+            },
+            "orden": 68,
+            "tramo": {
+              "id": 78,
+              "orden": 744
+            },
+            "equipo": null,
+            "nombre": "Miguelete",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:35:00.000Z"
+            },
+            "idPunto": 4279,
+            "llegada": {
+              "programada": "2026-06-30T17:34:30.000Z"
+            },
+            "idElemento": 271,
+            "programada": true,
+            "segundos": 2758
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1193,
+              "nombre": "1"
+            },
+            "orden": 74,
+            "tramo": {
+              "id": 78,
+              "orden": 824
+            },
+            "equipo": null,
+            "nombre": "San Martín",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:39:00.000Z"
+            },
+            "idPunto": 4351,
+            "llegada": {
+              "programada": "2026-06-30T17:38:30.000Z"
+            },
+            "idElemento": 360,
+            "programada": true,
+            "segundos": 2998
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1195,
+              "nombre": "1"
+            },
+            "orden": 80,
+            "tramo": {
+              "id": 78,
+              "orden": 896
+            },
+            "equipo": null,
+            "nombre": "San Andrés",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:41:00.000Z"
+            },
+            "idPunto": 4290,
+            "llegada": {
+              "programada": "2026-06-30T17:40:30.000Z"
+            },
+            "idElemento": 353,
+            "programada": true,
+            "segundos": 3118
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1197,
+              "nombre": "1"
+            },
+            "orden": 86,
+            "tramo": {
+              "id": 78,
+              "orden": 945
+            },
+            "equipo": null,
+            "nombre": "Malaver",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:43:00.000Z"
+            },
+            "idPunto": 4296,
+            "llegada": {
+              "programada": "2026-06-30T17:42:30.000Z"
+            },
+            "idElemento": 249,
+            "programada": true,
+            "segundos": 3238
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1200,
+              "nombre": "2"
+            },
+            "orden": 91,
+            "tramo": {
+              "id": 78,
+              "orden": 996
+            },
+            "equipo": null,
+            "nombre": "V. Ballester",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:46:00.000Z"
+            },
+            "idPunto": 4352,
+            "llegada": {
+              "programada": "2026-06-30T17:45:30.000Z"
+            },
+            "idElemento": 412,
+            "programada": true,
+            "segundos": 3418
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1202,
+              "nombre": "2"
+            },
+            "orden": 98,
+            "tramo": {
+              "id": 78,
+              "orden": 1066
+            },
+            "equipo": null,
+            "nombre": "Chilavert",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:48:00.000Z"
+            },
+            "idPunto": 4306,
+            "llegada": {
+              "programada": "2026-06-30T17:47:30.000Z"
+            },
+            "idElemento": 79,
+            "programada": true,
+            "segundos": 3538
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true,
+            "segundos": 3688
+          }
+        ]
+      }
+    },
+    {
+      "arribo": {
+        "anden": {
+          "id": 6180,
+          "nombre": "7"
+        },
+        "orden": 0,
+        "equipo": {
+          "id": 269,
+          "gpss": [
+            "20055",
+            "20054",
+            "261",
+            "113"
+          ],
+          "nombre": "M28",
+          "esElectrico": 1
+        },
+        "nombre": "Retiro (LGM)",
+        "parada": true,
+        "salida": {
+          "programada": "2026-06-30T17:19:00.000Z"
+        },
+        "idPunto": 4311,
+        "llegada": {},
+        "idElemento": 332,
+        "programada": true,
+        "segundos": 1828
+      },
+      "servicio": {
+        "numero": 3577,
+        "ramal": {
+          "id": 9,
+          "nombre": "Retiro-J.L. Suárez",
+          "tolerancia": 359,
+          "cabeceraFinal": {
+            "id": 190,
+            "nombre": "J.L. Suárez",
+            "nombreCorto": "J. L. Suarez"
+          },
+          "cabeceraInicial": {
+            "id": 332,
+            "nombre": "Retiro (LGM)",
+            "nombreCorto": "Retiro (LGM)"
+          }
+        },
+        "gerencia": {
+          "id": 5,
+          "nombre": "Mitre"
+        },
+        "cancelacion": null,
+        "equipo": {
+          "id": 269,
+          "gpss": [
+            "20055",
+            "20054",
+            "261",
+            "113"
+          ],
+          "nombre": "M28",
+          "esElectrico": 1
+        },
+        "oculto": false,
+        "sentido": 1,
+        "tipo": {
+          "id": 1,
+          "nombre": "Normal",
+          "programado": true,
+          "clasificacion": {
+            "id": 1,
+            "nombre": "Pasajeros"
+          },
+          "subclasificacion": 1
+        },
+        "leyenda": null,
+        "location": null,
+        "id": "7e8d6790-1145-40e2-b05a-b6f66206e338",
+        "desde": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:19:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:19:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "estado": {
+            "id": 20,
+            "nombre": "Confirmado"
+          }
+        },
+        "hasta": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          }
+        },
+        "estaciones": [
+          {
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:19:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true,
+            "segundos": 1828
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1126,
+              "nombre": "1"
+            },
+            "orden": 18,
+            "tramo": {
+              "id": 3,
+              "orden": 283
+            },
+            "equipo": null,
+            "nombre": "3 de Febrero",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:30:00.000Z"
+            },
+            "idPunto": 4329,
+            "llegada": {
+              "programada": "2026-06-30T17:29:30.000Z"
+            },
+            "idElemento": 1,
+            "programada": true,
+            "segundos": 2458
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1127,
+              "nombre": "1"
+            },
+            "orden": 22,
+            "tramo": {
+              "id": 3,
+              "orden": 330
+            },
+            "equipo": null,
+            "nombre": "Ministro Carranza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:33:00.000Z"
+            },
+            "idPunto": 4332,
+            "llegada": {
+              "programada": "2026-06-30T17:32:30.000Z"
+            },
+            "idElemento": 272,
+            "programada": true,
+            "segundos": 2638
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1129,
+              "nombre": "1"
+            },
+            "orden": 28,
+            "tramo": {
+              "id": 3,
+              "orden": 398
+            },
+            "equipo": null,
+            "nombre": "Colegiales",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:36:00.000Z"
+            },
+            "idPunto": 4338,
+            "llegada": {
+              "programada": "2026-06-30T17:35:20.000Z"
+            },
+            "idElemento": 91,
+            "programada": true,
+            "segundos": 2808
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1131,
+              "nombre": "1"
+            },
+            "orden": 36,
+            "tramo": {
+              "id": 3,
+              "orden": 469
+            },
+            "equipo": null,
+            "nombre": "Belgrano R",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:40:00.000Z"
+            },
+            "idPunto": 4344,
+            "llegada": {
+              "programada": "2026-06-30T17:39:20.000Z"
+            },
+            "idElemento": 35,
+            "programada": true,
+            "segundos": 3048
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1185,
+              "nombre": "1"
+            },
+            "orden": 46,
+            "tramo": {
+              "id": 78,
+              "orden": 549
+            },
+            "equipo": null,
+            "nombre": "L. M. Drago",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:44:00.000Z"
+            },
+            "idPunto": 4257,
+            "llegada": {
+              "programada": "2026-06-30T17:43:30.000Z"
+            },
+            "idElemento": 236,
+            "programada": true,
+            "segundos": 3298
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1187,
+              "nombre": "1"
+            },
+            "orden": 53,
+            "tramo": {
+              "id": 78,
+              "orden": 603
+            },
+            "equipo": null,
+            "nombre": "Gral. Urquiza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:47:00.000Z"
+            },
+            "idPunto": 4264,
+            "llegada": {
+              "programada": "2026-06-30T17:45:30.000Z"
+            },
+            "idElemento": 150,
+            "programada": true,
+            "segundos": 3418
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1189,
+              "nombre": "1"
+            },
+            "orden": 62,
+            "tramo": {
+              "id": 78,
+              "orden": 676
+            },
+            "equipo": null,
+            "nombre": "Pueyrredón",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:50:00.000Z"
+            },
+            "idPunto": 4272,
+            "llegada": {
+              "programada": "2026-06-30T17:49:30.000Z"
+            },
+            "idElemento": 318,
+            "programada": true,
+            "segundos": 3658
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1191,
+              "nombre": "1"
+            },
+            "orden": 68,
+            "tramo": {
+              "id": 78,
+              "orden": 744
+            },
+            "equipo": null,
+            "nombre": "Miguelete",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:54:00.000Z"
+            },
+            "idPunto": 4279,
+            "llegada": {
+              "programada": "2026-06-30T17:53:30.000Z"
+            },
+            "idElemento": 271,
+            "programada": true,
+            "segundos": 3898
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1193,
+              "nombre": "1"
+            },
+            "orden": 74,
+            "tramo": {
+              "id": 78,
+              "orden": 824
+            },
+            "equipo": null,
+            "nombre": "San Martín",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:58:00.000Z"
+            },
+            "idPunto": 4351,
+            "llegada": {
+              "programada": "2026-06-30T17:57:30.000Z"
+            },
+            "idElemento": 360,
+            "programada": true,
+            "segundos": 4138
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1195,
+              "nombre": "1"
+            },
+            "orden": 80,
+            "tramo": {
+              "id": 78,
+              "orden": 896
+            },
+            "equipo": null,
+            "nombre": "San Andrés",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:00:00.000Z"
+            },
+            "idPunto": 4290,
+            "llegada": {
+              "programada": "2026-06-30T17:59:30.000Z"
+            },
+            "idElemento": 353,
+            "programada": true,
+            "segundos": 4258
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1197,
+              "nombre": "1"
+            },
+            "orden": 86,
+            "tramo": {
+              "id": 78,
+              "orden": 945
+            },
+            "equipo": null,
+            "nombre": "Malaver",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:02:00.000Z"
+            },
+            "idPunto": 4296,
+            "llegada": {
+              "programada": "2026-06-30T18:01:30.000Z"
+            },
+            "idElemento": 249,
+            "programada": true,
+            "segundos": 4378
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1200,
+              "nombre": "2"
+            },
+            "orden": 91,
+            "tramo": {
+              "id": 78,
+              "orden": 996
+            },
+            "equipo": null,
+            "nombre": "V. Ballester",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:05:00.000Z"
+            },
+            "idPunto": 4352,
+            "llegada": {
+              "programada": "2026-06-30T18:04:30.000Z"
+            },
+            "idElemento": 412,
+            "programada": true,
+            "segundos": 4558
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1202,
+              "nombre": "2"
+            },
+            "orden": 98,
+            "tramo": {
+              "id": 78,
+              "orden": 1066
+            },
+            "equipo": null,
+            "nombre": "Chilavert",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:07:00.000Z"
+            },
+            "idPunto": 4306,
+            "llegada": {
+              "programada": "2026-06-30T18:06:30.000Z"
+            },
+            "idElemento": 79,
+            "programada": true,
+            "segundos": 4678
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true,
+            "segundos": 4828
+          }
+        ]
+      }
+    },
+    {
+      "arribo": {
+        "anden": {
+          "id": 1183,
+          "nombre": "5"
+        },
+        "orden": 0,
+        "equipo": {
+          "id": 292,
+          "gpss": [
+            "20045",
+            "20044",
+            "143",
+            "162"
+          ],
+          "nombre": "M23",
+          "esElectrico": 1
+        },
+        "nombre": "Retiro (LGM)",
+        "parada": true,
+        "salida": {
+          "programada": "2026-06-30T17:37:00.000Z"
+        },
+        "idPunto": 4311,
+        "llegada": {},
+        "idElemento": 332,
+        "programada": true,
+        "segundos": 2908
+      },
+      "servicio": {
+        "numero": 3579,
+        "ramal": {
+          "id": 9,
+          "nombre": "Retiro-J.L. Suárez",
+          "tolerancia": 359,
+          "cabeceraFinal": {
+            "id": 190,
+            "nombre": "J.L. Suárez",
+            "nombreCorto": "J. L. Suarez"
+          },
+          "cabeceraInicial": {
+            "id": 332,
+            "nombre": "Retiro (LGM)",
+            "nombreCorto": "Retiro (LGM)"
+          }
+        },
+        "gerencia": {
+          "id": 5,
+          "nombre": "Mitre"
+        },
+        "cancelacion": null,
+        "equipo": {
+          "id": 292,
+          "gpss": [
+            "20045",
+            "20044",
+            "143",
+            "162"
+          ],
+          "nombre": "M23",
+          "esElectrico": 1
+        },
+        "oculto": false,
+        "sentido": 1,
+        "tipo": {
+          "id": 1,
+          "nombre": "Normal",
+          "programado": true,
+          "clasificacion": {
+            "id": 1,
+            "nombre": "Pasajeros"
+          },
+          "subclasificacion": 1
+        },
+        "leyenda": null,
+        "location": null,
+        "id": "13af491b-f5e2-431f-b699-45b0c9c900eb",
+        "desde": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:37:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:37:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "estado": {
+            "id": 20,
+            "nombre": "Confirmado"
+          }
+        },
+        "hasta": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          }
+        },
+        "estaciones": [
+          {
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:37:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true,
+            "segundos": 2908
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1126,
+              "nombre": "1"
+            },
+            "orden": 18,
+            "tramo": {
+              "id": 3,
+              "orden": 283
+            },
+            "equipo": null,
+            "nombre": "3 de Febrero",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:48:00.000Z"
+            },
+            "idPunto": 4329,
+            "llegada": {
+              "programada": "2026-06-30T17:47:30.000Z"
+            },
+            "idElemento": 1,
+            "programada": true,
+            "segundos": 3538
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1127,
+              "nombre": "1"
+            },
+            "orden": 22,
+            "tramo": {
+              "id": 3,
+              "orden": 330
+            },
+            "equipo": null,
+            "nombre": "Ministro Carranza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:51:00.000Z"
+            },
+            "idPunto": 4332,
+            "llegada": {
+              "programada": "2026-06-30T17:50:30.000Z"
+            },
+            "idElemento": 272,
+            "programada": true,
+            "segundos": 3718
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1129,
+              "nombre": "1"
+            },
+            "orden": 28,
+            "tramo": {
+              "id": 3,
+              "orden": 398
+            },
+            "equipo": null,
+            "nombre": "Colegiales",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:54:00.000Z"
+            },
+            "idPunto": 4338,
+            "llegada": {
+              "programada": "2026-06-30T17:53:20.000Z"
+            },
+            "idElemento": 91,
+            "programada": true,
+            "segundos": 3888
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1131,
+              "nombre": "1"
+            },
+            "orden": 36,
+            "tramo": {
+              "id": 3,
+              "orden": 469
+            },
+            "equipo": null,
+            "nombre": "Belgrano R",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:58:00.000Z"
+            },
+            "idPunto": 4344,
+            "llegada": {
+              "programada": "2026-06-30T17:57:20.000Z"
+            },
+            "idElemento": 35,
+            "programada": true,
+            "segundos": 4128
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1185,
+              "nombre": "1"
+            },
+            "orden": 46,
+            "tramo": {
+              "id": 78,
+              "orden": 549
+            },
+            "equipo": null,
+            "nombre": "L. M. Drago",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:02:00.000Z"
+            },
+            "idPunto": 4257,
+            "llegada": {
+              "programada": "2026-06-30T18:01:30.000Z"
+            },
+            "idElemento": 236,
+            "programada": true,
+            "segundos": 4378
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1187,
+              "nombre": "1"
+            },
+            "orden": 53,
+            "tramo": {
+              "id": 78,
+              "orden": 603
+            },
+            "equipo": null,
+            "nombre": "Gral. Urquiza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:05:00.000Z"
+            },
+            "idPunto": 4264,
+            "llegada": {
+              "programada": "2026-06-30T18:03:30.000Z"
+            },
+            "idElemento": 150,
+            "programada": true,
+            "segundos": 4498
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1189,
+              "nombre": "1"
+            },
+            "orden": 62,
+            "tramo": {
+              "id": 78,
+              "orden": 676
+            },
+            "equipo": null,
+            "nombre": "Pueyrredón",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:08:00.000Z"
+            },
+            "idPunto": 4272,
+            "llegada": {
+              "programada": "2026-06-30T18:07:30.000Z"
+            },
+            "idElemento": 318,
+            "programada": true,
+            "segundos": 4738
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1191,
+              "nombre": "1"
+            },
+            "orden": 68,
+            "tramo": {
+              "id": 78,
+              "orden": 744
+            },
+            "equipo": null,
+            "nombre": "Miguelete",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:12:00.000Z"
+            },
+            "idPunto": 4279,
+            "llegada": {
+              "programada": "2026-06-30T18:11:30.000Z"
+            },
+            "idElemento": 271,
+            "programada": true,
+            "segundos": 4978
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1193,
+              "nombre": "1"
+            },
+            "orden": 74,
+            "tramo": {
+              "id": 78,
+              "orden": 824
+            },
+            "equipo": null,
+            "nombre": "San Martín",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:16:00.000Z"
+            },
+            "idPunto": 4351,
+            "llegada": {
+              "programada": "2026-06-30T18:15:30.000Z"
+            },
+            "idElemento": 360,
+            "programada": true,
+            "segundos": 5218
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1195,
+              "nombre": "1"
+            },
+            "orden": 80,
+            "tramo": {
+              "id": 78,
+              "orden": 896
+            },
+            "equipo": null,
+            "nombre": "San Andrés",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:18:00.000Z"
+            },
+            "idPunto": 4290,
+            "llegada": {
+              "programada": "2026-06-30T18:17:30.000Z"
+            },
+            "idElemento": 353,
+            "programada": true,
+            "segundos": 5338
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1197,
+              "nombre": "1"
+            },
+            "orden": 86,
+            "tramo": {
+              "id": 78,
+              "orden": 945
+            },
+            "equipo": null,
+            "nombre": "Malaver",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:20:00.000Z"
+            },
+            "idPunto": 4296,
+            "llegada": {
+              "programada": "2026-06-30T18:19:30.000Z"
+            },
+            "idElemento": 249,
+            "programada": true,
+            "segundos": 5458
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1200,
+              "nombre": "2"
+            },
+            "orden": 91,
+            "tramo": {
+              "id": 78,
+              "orden": 996
+            },
+            "equipo": null,
+            "nombre": "V. Ballester",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:23:00.000Z"
+            },
+            "idPunto": 4352,
+            "llegada": {
+              "programada": "2026-06-30T18:22:30.000Z"
+            },
+            "idElemento": 412,
+            "programada": true,
+            "segundos": 5638
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1202,
+              "nombre": "2"
+            },
+            "orden": 98,
+            "tramo": {
+              "id": 78,
+              "orden": 1066
+            },
+            "equipo": null,
+            "nombre": "Chilavert",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:25:00.000Z"
+            },
+            "idPunto": 4306,
+            "llegada": {
+              "programada": "2026-06-30T18:24:30.000Z"
+            },
+            "idElemento": 79,
+            "programada": true,
+            "segundos": 5758
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true,
+            "segundos": 5908
+          }
+        ]
+      }
+    },
+    {
+      "arribo": {
+        "anden": {
+          "id": 6180,
+          "nombre": "7"
+        },
+        "orden": 0,
+        "equipo": {
+          "id": 33,
+          "gpss": [
+            "20003",
+            "337",
+            "20034",
+            "345"
+          ],
+          "nombre": "M02",
+          "esElectrico": 1
+        },
+        "nombre": "Retiro (LGM)",
+        "parada": true,
+        "salida": {
+          "programada": "2026-06-30T17:55:00.000Z"
+        },
+        "idPunto": 4311,
+        "llegada": {},
+        "idElemento": 332,
+        "programada": true,
+        "segundos": 3988
+      },
+      "servicio": {
+        "numero": 3583,
+        "ramal": {
+          "id": 9,
+          "nombre": "Retiro-J.L. Suárez",
+          "tolerancia": 359,
+          "cabeceraFinal": {
+            "id": 190,
+            "nombre": "J.L. Suárez",
+            "nombreCorto": "J. L. Suarez"
+          },
+          "cabeceraInicial": {
+            "id": 332,
+            "nombre": "Retiro (LGM)",
+            "nombreCorto": "Retiro (LGM)"
+          }
+        },
+        "gerencia": {
+          "id": 5,
+          "nombre": "Mitre"
+        },
+        "cancelacion": null,
+        "equipo": {
+          "id": 33,
+          "gpss": [
+            "20003",
+            "337",
+            "20034",
+            "345"
+          ],
+          "nombre": "M02",
+          "esElectrico": 1
+        },
+        "oculto": false,
+        "sentido": 1,
+        "tipo": {
+          "id": 1,
+          "nombre": "Normal",
+          "programado": true,
+          "clasificacion": {
+            "id": 1,
+            "nombre": "Pasajeros"
+          },
+          "subclasificacion": 1
+        },
+        "leyenda": null,
+        "location": null,
+        "id": "0b56bc48-292f-47ae-b345-84c682999378",
+        "desde": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:55:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:55:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "estado": {
+            "id": 20,
+            "nombre": "Confirmado"
+          }
+        },
+        "hasta": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          }
+        },
+        "estaciones": [
+          {
+            "anden": {
+              "id": 6180,
+              "nombre": "7"
+            },
+            "orden": 0,
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T17:55:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true,
+            "segundos": 3988
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1126,
+              "nombre": "1"
+            },
+            "orden": 18,
+            "tramo": {
+              "id": 3,
+              "orden": 283
+            },
+            "equipo": null,
+            "nombre": "3 de Febrero",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:06:00.000Z"
+            },
+            "idPunto": 4329,
+            "llegada": {
+              "programada": "2026-06-30T18:05:30.000Z"
+            },
+            "idElemento": 1,
+            "programada": true,
+            "segundos": 4618
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1127,
+              "nombre": "1"
+            },
+            "orden": 22,
+            "tramo": {
+              "id": 3,
+              "orden": 330
+            },
+            "equipo": null,
+            "nombre": "Ministro Carranza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:09:00.000Z"
+            },
+            "idPunto": 4332,
+            "llegada": {
+              "programada": "2026-06-30T18:08:30.000Z"
+            },
+            "idElemento": 272,
+            "programada": true,
+            "segundos": 4798
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1129,
+              "nombre": "1"
+            },
+            "orden": 28,
+            "tramo": {
+              "id": 3,
+              "orden": 398
+            },
+            "equipo": null,
+            "nombre": "Colegiales",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:12:00.000Z"
+            },
+            "idPunto": 4338,
+            "llegada": {
+              "programada": "2026-06-30T18:11:20.000Z"
+            },
+            "idElemento": 91,
+            "programada": true,
+            "segundos": 4968
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1131,
+              "nombre": "1"
+            },
+            "orden": 36,
+            "tramo": {
+              "id": 3,
+              "orden": 469
+            },
+            "equipo": null,
+            "nombre": "Belgrano R",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:16:00.000Z"
+            },
+            "idPunto": 4344,
+            "llegada": {
+              "programada": "2026-06-30T18:15:20.000Z"
+            },
+            "idElemento": 35,
+            "programada": true,
+            "segundos": 5208
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1185,
+              "nombre": "1"
+            },
+            "orden": 46,
+            "tramo": {
+              "id": 78,
+              "orden": 549
+            },
+            "equipo": null,
+            "nombre": "L. M. Drago",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:20:00.000Z"
+            },
+            "idPunto": 4257,
+            "llegada": {
+              "programada": "2026-06-30T18:19:30.000Z"
+            },
+            "idElemento": 236,
+            "programada": true,
+            "segundos": 5458
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1187,
+              "nombre": "1"
+            },
+            "orden": 53,
+            "tramo": {
+              "id": 78,
+              "orden": 603
+            },
+            "equipo": null,
+            "nombre": "Gral. Urquiza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:23:00.000Z"
+            },
+            "idPunto": 4264,
+            "llegada": {
+              "programada": "2026-06-30T18:21:30.000Z"
+            },
+            "idElemento": 150,
+            "programada": true,
+            "segundos": 5578
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1189,
+              "nombre": "1"
+            },
+            "orden": 62,
+            "tramo": {
+              "id": 78,
+              "orden": 676
+            },
+            "equipo": null,
+            "nombre": "Pueyrredón",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:26:00.000Z"
+            },
+            "idPunto": 4272,
+            "llegada": {
+              "programada": "2026-06-30T18:25:30.000Z"
+            },
+            "idElemento": 318,
+            "programada": true,
+            "segundos": 5818
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1191,
+              "nombre": "1"
+            },
+            "orden": 68,
+            "tramo": {
+              "id": 78,
+              "orden": 744
+            },
+            "equipo": null,
+            "nombre": "Miguelete",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:30:00.000Z"
+            },
+            "idPunto": 4279,
+            "llegada": {
+              "programada": "2026-06-30T18:29:30.000Z"
+            },
+            "idElemento": 271,
+            "programada": true,
+            "segundos": 6058
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1193,
+              "nombre": "1"
+            },
+            "orden": 74,
+            "tramo": {
+              "id": 78,
+              "orden": 824
+            },
+            "equipo": null,
+            "nombre": "San Martín",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:34:00.000Z"
+            },
+            "idPunto": 4351,
+            "llegada": {
+              "programada": "2026-06-30T18:33:30.000Z"
+            },
+            "idElemento": 360,
+            "programada": true,
+            "segundos": 6298
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1195,
+              "nombre": "1"
+            },
+            "orden": 80,
+            "tramo": {
+              "id": 78,
+              "orden": 896
+            },
+            "equipo": null,
+            "nombre": "San Andrés",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:36:00.000Z"
+            },
+            "idPunto": 4290,
+            "llegada": {
+              "programada": "2026-06-30T18:35:30.000Z"
+            },
+            "idElemento": 353,
+            "programada": true,
+            "segundos": 6418
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1197,
+              "nombre": "1"
+            },
+            "orden": 86,
+            "tramo": {
+              "id": 78,
+              "orden": 945
+            },
+            "equipo": null,
+            "nombre": "Malaver",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:38:00.000Z"
+            },
+            "idPunto": 4296,
+            "llegada": {
+              "programada": "2026-06-30T18:37:30.000Z"
+            },
+            "idElemento": 249,
+            "programada": true,
+            "segundos": 6538
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1200,
+              "nombre": "2"
+            },
+            "orden": 91,
+            "tramo": {
+              "id": 78,
+              "orden": 996
+            },
+            "equipo": null,
+            "nombre": "V. Ballester",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:41:00.000Z"
+            },
+            "idPunto": 4352,
+            "llegada": {
+              "programada": "2026-06-30T18:40:30.000Z"
+            },
+            "idElemento": 412,
+            "programada": true,
+            "segundos": 6718
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1202,
+              "nombre": "2"
+            },
+            "orden": 98,
+            "tramo": {
+              "id": 78,
+              "orden": 1066
+            },
+            "equipo": null,
+            "nombre": "Chilavert",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:43:00.000Z"
+            },
+            "idPunto": 4306,
+            "llegada": {
+              "programada": "2026-06-30T18:42:30.000Z"
+            },
+            "idElemento": 79,
+            "programada": true,
+            "segundos": 6838
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T18:45:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true,
+            "segundos": 6988
+          }
+        ]
+      }
+    },
+    {
+      "arribo": {
+        "anden": {
+          "id": 1183,
+          "nombre": "5"
+        },
+        "orden": 0,
+        "equipo": null,
+        "nombre": "Retiro (LGM)",
+        "parada": true,
+        "salida": {
+          "programada": "2026-06-30T18:13:00.000Z"
+        },
+        "idPunto": 4311,
+        "llegada": {},
+        "idElemento": 332,
+        "programada": true,
+        "segundos": 5068
+      },
+      "servicio": {
+        "numero": 3585,
+        "ramal": {
+          "id": 9,
+          "nombre": "Retiro-J.L. Suárez",
+          "tolerancia": 359,
+          "cabeceraFinal": {
+            "id": 190,
+            "nombre": "J.L. Suárez",
+            "nombreCorto": "J. L. Suarez"
+          },
+          "cabeceraInicial": {
+            "id": 332,
+            "nombre": "Retiro (LGM)",
+            "nombreCorto": "Retiro (LGM)"
+          }
+        },
+        "gerencia": {
+          "id": 5,
+          "nombre": "Mitre"
+        },
+        "cancelacion": null,
+        "equipo": null,
+        "oculto": false,
+        "sentido": 1,
+        "tipo": {
+          "id": 1,
+          "nombre": "Normal",
+          "programado": true,
+          "clasificacion": {
+            "id": 1,
+            "nombre": "Pasajeros"
+          },
+          "subclasificacion": 1
+        },
+        "leyenda": null,
+        "location": null,
+        "id": "393a1783-da4a-4b9c-8617-80dd4ad41648",
+        "desde": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:13:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "tramo": {
+              "id": 1,
+              "orden": 1
+            },
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:13:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true
+          },
+          "estado": {
+            "id": 10,
+            "nombre": "Programado"
+          }
+        },
+        "hasta": {
+          "estacion": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          },
+          "punto": {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true
+          }
+        },
+        "estaciones": [
+          {
+            "anden": {
+              "id": 1183,
+              "nombre": "5"
+            },
+            "orden": 0,
+            "equipo": null,
+            "nombre": "Retiro (LGM)",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:13:00.000Z"
+            },
+            "idPunto": 4311,
+            "llegada": {},
+            "idElemento": 332,
+            "programada": true,
+            "segundos": 5068
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1126,
+              "nombre": "1"
+            },
+            "orden": 18,
+            "tramo": {
+              "id": 3,
+              "orden": 283
+            },
+            "equipo": null,
+            "nombre": "3 de Febrero",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:24:00.000Z"
+            },
+            "idPunto": 4329,
+            "llegada": {
+              "programada": "2026-06-30T18:23:30.000Z"
+            },
+            "idElemento": 1,
+            "programada": true,
+            "segundos": 5698
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1127,
+              "nombre": "1"
+            },
+            "orden": 22,
+            "tramo": {
+              "id": 3,
+              "orden": 330
+            },
+            "equipo": null,
+            "nombre": "Ministro Carranza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:27:00.000Z"
+            },
+            "idPunto": 4332,
+            "llegada": {
+              "programada": "2026-06-30T18:26:30.000Z"
+            },
+            "idElemento": 272,
+            "programada": true,
+            "segundos": 5878
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1129,
+              "nombre": "1"
+            },
+            "orden": 28,
+            "tramo": {
+              "id": 3,
+              "orden": 398
+            },
+            "equipo": null,
+            "nombre": "Colegiales",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:30:00.000Z"
+            },
+            "idPunto": 4338,
+            "llegada": {
+              "programada": "2026-06-30T18:29:20.000Z"
+            },
+            "idElemento": 91,
+            "programada": true,
+            "segundos": 6048
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1131,
+              "nombre": "1"
+            },
+            "orden": 36,
+            "tramo": {
+              "id": 3,
+              "orden": 469
+            },
+            "equipo": null,
+            "nombre": "Belgrano R",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:34:00.000Z"
+            },
+            "idPunto": 4344,
+            "llegada": {
+              "programada": "2026-06-30T18:33:20.000Z"
+            },
+            "idElemento": 35,
+            "programada": true,
+            "segundos": 6288
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1185,
+              "nombre": "1"
+            },
+            "orden": 46,
+            "tramo": {
+              "id": 78,
+              "orden": 549
+            },
+            "equipo": null,
+            "nombre": "L. M. Drago",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:38:00.000Z"
+            },
+            "idPunto": 4257,
+            "llegada": {
+              "programada": "2026-06-30T18:37:30.000Z"
+            },
+            "idElemento": 236,
+            "programada": true,
+            "segundos": 6538
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1187,
+              "nombre": "1"
+            },
+            "orden": 53,
+            "tramo": {
+              "id": 78,
+              "orden": 603
+            },
+            "equipo": null,
+            "nombre": "Gral. Urquiza",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:41:00.000Z"
+            },
+            "idPunto": 4264,
+            "llegada": {
+              "programada": "2026-06-30T18:39:30.000Z"
+            },
+            "idElemento": 150,
+            "programada": true,
+            "segundos": 6658
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1189,
+              "nombre": "1"
+            },
+            "orden": 62,
+            "tramo": {
+              "id": 78,
+              "orden": 676
+            },
+            "equipo": null,
+            "nombre": "Pueyrredón",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:44:00.000Z"
+            },
+            "idPunto": 4272,
+            "llegada": {
+              "programada": "2026-06-30T18:43:30.000Z"
+            },
+            "idElemento": 318,
+            "programada": true,
+            "segundos": 6898
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1191,
+              "nombre": "1"
+            },
+            "orden": 68,
+            "tramo": {
+              "id": 78,
+              "orden": 744
+            },
+            "equipo": null,
+            "nombre": "Miguelete",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:48:00.000Z"
+            },
+            "idPunto": 4279,
+            "llegada": {
+              "programada": "2026-06-30T18:47:30.000Z"
+            },
+            "idElemento": 271,
+            "programada": true,
+            "segundos": 7138
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1193,
+              "nombre": "1"
+            },
+            "orden": 74,
+            "tramo": {
+              "id": 78,
+              "orden": 824
+            },
+            "equipo": null,
+            "nombre": "San Martín",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:52:00.000Z"
+            },
+            "idPunto": 4351,
+            "llegada": {
+              "programada": "2026-06-30T18:51:30.000Z"
+            },
+            "idElemento": 360,
+            "programada": true,
+            "segundos": 7378
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1195,
+              "nombre": "1"
+            },
+            "orden": 80,
+            "tramo": {
+              "id": 78,
+              "orden": 896
+            },
+            "equipo": null,
+            "nombre": "San Andrés",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:54:00.000Z"
+            },
+            "idPunto": 4290,
+            "llegada": {
+              "programada": "2026-06-30T18:53:30.000Z"
+            },
+            "idElemento": 353,
+            "programada": true,
+            "segundos": 7498
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1197,
+              "nombre": "1"
+            },
+            "orden": 86,
+            "tramo": {
+              "id": 78,
+              "orden": 945
+            },
+            "equipo": null,
+            "nombre": "Malaver",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:56:00.000Z"
+            },
+            "idPunto": 4296,
+            "llegada": {
+              "programada": "2026-06-30T18:55:30.000Z"
+            },
+            "idElemento": 249,
+            "programada": true,
+            "segundos": 7618
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1200,
+              "nombre": "2"
+            },
+            "orden": 91,
+            "tramo": {
+              "id": 78,
+              "orden": 996
+            },
+            "equipo": null,
+            "nombre": "V. Ballester",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T18:59:00.000Z"
+            },
+            "idPunto": 4352,
+            "llegada": {
+              "programada": "2026-06-30T18:58:30.000Z"
+            },
+            "idElemento": 412,
+            "programada": true,
+            "segundos": 7798
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 1202,
+              "nombre": "2"
+            },
+            "orden": 98,
+            "tramo": {
+              "id": 78,
+              "orden": 1066
+            },
+            "equipo": null,
+            "nombre": "Chilavert",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T19:01:00.000Z"
+            },
+            "idPunto": 4306,
+            "llegada": {
+              "programada": "2026-06-30T19:00:30.000Z"
+            },
+            "idElemento": 79,
+            "programada": true,
+            "segundos": 7918
+          },
+          {
+            "tipo": {
+              "id": 1,
+              "nombre": "Estación"
+            },
+            "anden": {
+              "id": 4262,
+              "nombre": "1"
+            },
+            "orden": 102,
+            "tramo": {
+              "id": 79,
+              "orden": 1125
+            },
+            "equipo": null,
+            "nombre": "J. L. Suarez",
+            "parada": true,
+            "salida": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idPunto": 4309,
+            "llegada": {
+              "programada": "2026-06-30T19:03:00.000Z"
+            },
+            "idElemento": 190,
+            "programada": true,
+            "segundos": 8068
+          }
+        ]
+      }
+    }
+  ],
+  "total": 5
+}

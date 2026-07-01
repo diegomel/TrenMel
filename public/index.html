@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport-fit=cover le indica al celular que use el 100% de la pantalla física detrás de la hora y batería -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>TrenMel - Arribos en Tiempo Real</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <style>
+        /* Desactivamos el comportamiento web de scroll global y toques grises en mobile */
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #ffffff; /* Blanco puro para máxima elegancia y legibilidad */
+            -webkit-tap-highlight-color: transparent; 
+        }
+
+        /* Ocultamos de forma absoluta todas las barras de desplazamiento del navegador */
+        * {
+            scrollbar-width: none; /* Firefox */
+        }
+        *::-webkit-scrollbar { 
+            display: none; /* Chrome, Safari, Opera */
+        }
+        
+        /* Contenedor adaptativo Edge-to-Edge para cámaras Notch y barras de navegación nativas */
+        .contenedor-inmersivo {
+            padding-top: calc(env(safe-area-inset-top, 0px) + 12px);
+            padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+            padding-left: calc(env(safe-area-inset-left, 0px) + 12px);
+            padding-right: calc(env(safe-area-inset-right, 0px) + 12px);
+        }
+
+        /* Micro-animación nativa de entrada de tarjetas */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-card-entrance {
+            animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+    <!-- Distribución fija en eje vertical (Flexbox h-full) para evitar scroll de pantalla completa -->
+    <div class="flex flex-col h-full w-full max-w-md mx-auto contenedor-inmersivo space-y-2.5">
+
+        <!-- HEADER COMPACTADO (Task 2: Reducidos espaciados p-2.5, rounded-2xl e iconos optimizados) -->
+        <div class="flex justify-between items-center bg-gradient-to-br from-blue-50 to-indigo-50/60 p-2.5 rounded-2xl border border-blue-200 shadow-xl shadow-blue-950/10 ring-1 ring-blue-500/10 shrink-0">
+            <div class="flex items-center gap-2">
+                <div class="bg-white p-1.5 rounded-xl text-blue-600 border border-blue-100 shadow-3xs">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v7a2 2 0 002 2h1v2a1 1 0 001.6.8l2.4-1.8h2l2.4 1.8a1 1 0 001.6-.8v-2h1a2 2 0 002-2V6a2 2 0 00-2-2H4zm2 3a1 1 0 100 2h8a1 1 0 100-2H6zm0 4a1 1 0 100 2h1a1 1 0 100-2H6zm5 0a1 1 0 100 2h1a1 1 0 100-2H11z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-base font-black text-slate-800 tracking-tight leading-none">TrenMel</h1>
+                    <p class="text-[9px] text-slate-400 font-bold mt-0.5 tracking-wide uppercase">Arribos en tiempo real</p>
+                </div>
+            </div>
+
+            <button type="button" id="btnAbout" class="p-1.5 bg-white hover:bg-slate-50 text-slate-500 hover:text-slate-700 rounded-xl border border-blue-150 transition-colors cursor-pointer focus:outline-none shadow-3xs" title="Acerca de TrenMel">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- PANEL DE ESTADO DE RED -->
+        <div class="bg-white rounded-2xl border-2 border-blue-600 shadow-3xs overflow-hidden shrink-0">
+            <button type="button" id="btnToggleEstado" class="w-full px-3.5 py-2.5 bg-slate-50 hover:bg-slate-100/80 flex justify-between items-center text-xs font-black uppercase tracking-wider text-slate-700 border-b border-b-slate-200 cursor-pointer focus:outline-none">
+                <span class="flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-600 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l5.447 2.724A1 1 0 0021 18.382V7.618a1 1 0 00-1.447-.894L15 10m0 13l-6-3m6-3V10m0 0l-6-3" />
+                    </svg>
+                    <span id="textoEstadoRed">Estado de Red (Cargando...)</span>
+                </span>
+                <svg id="arrowIcon" xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 transform transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+            </button>
+            <div id="contenedorLineas" class="hidden p-2.5 space-y-2 max-h-[180px] overflow-y-auto bg-slate-50/50"></div>
+        </div>
+
+        <!-- FORMULARIO DE BÚSQUEDA -->
+        <div class="bg-gradient-to-br from-blue-50 to-indigo-50/60 p-4 rounded-3xl border border-blue-200 shadow-2xl shadow-blue-950/15 ring-1 ring-blue-500/10 relative shrink-0">
+            <div class="relative space-y-1.5">
+                <div class="relative">
+                    <label class="block text-[10px] font-bold text-blue-800 uppercase tracking-wide mb-0.5">Estación de Origen</label>
+                    <div class="flex items-center gap-1.5">
+                        <input type="text" id="estacionInput" autocomplete="off" placeholder="Ej: Constitución, Retiro..." class="w-full bg-white border border-blue-200 rounded-xl px-3 py-2 text-sm font-semibold focus:outline-none focus:border-blue-500 transition-colors shadow-2xs">
+                        <button type="button" id="btnGPS" class="p-2 bg-white hover:bg-slate-50 text-slate-500 hover:text-slate-700 border border-slate-200 rounded-xl transition-all cursor-pointer focus:outline-none shadow-2xs" title="Usar Ubicación Actual">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div id="sugerenciasOrigen" class="absolute left-0 right-14 top-[58px] bg-white border border-slate-200 rounded-xl shadow-lg max-h-44 overflow-y-auto z-40 hidden divide-y divide-slate-100 overflow-hidden"></div>
+                </div>
+
+                <div class="relative">
+                    <label class="block text-[10px] font-bold text-blue-800 uppercase tracking-wide mb-0.5">Estación de Destino (Opcional)</label>
+                    <input type="text" id="destinoInput" autocomplete="off" placeholder="Ej: La Plata, Alejandro Korn..." class="w-full bg-white border border-blue-200 rounded-xl px-3 py-2 pr-10 text-sm font-semibold focus:outline-none focus:border-blue-500 transition-colors shadow-2xs">
+                    <div id="sugerenciasDestino" class="absolute left-0 right-0 top-[58px] bg-white border border-slate-200 rounded-xl shadow-lg max-h-44 overflow-y-auto z-40 hidden divide-y divide-slate-100 overflow-hidden"></div>
+                </div>
+
+                <!-- BOTÓN DE INVERSIÓN -->
+                <button type="button" id="btnInvertir" class="absolute right-8 top-[50px] p-1.5 bg-white hover:bg-slate-50 text-blue-600 rounded-lg border border-slate-200 shadow-3xs active:scale-95 transition-all cursor-pointer focus:outline-none" title="Invertir trayecto">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 16V4m0 4L3 8m4-4l4 4m6 4v12m0 0l4-4m-4 4l-4-4" />
+                    </svg>
+                </button>
+            </div>
+
+            <button type="button" id="btnBuscar" class="w-full mt-3 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-black uppercase tracking-wider rounded-xl shadow-md hover:shadow-lg transition-all active:scale-[0.99] cursor-pointer focus:outline-none">
+                Buscar Servicios
+            </button>
+        </div>
+
+        <!-- FAVORITOS COMPACTADOS -->
+        <div id="favoritosContainer" class="flex flex-wrap gap-1.5 -mt-1.5 mb-1.5 shrink-0"></div>
+
+        <!-- CONTENEDOR DINÁMICO DE RESULTADOS (Ocupa el 100% del espacio restante y rueda de manera aislada) -->
+        <div id="resultadosContainer" class="flex-1 overflow-y-auto pr-0.5 space-y-1 pb-4"></div>
+
+    </div>
+
+    <!-- MODAL DE RAMAL DETALLADO -->
+    <div id="ramalModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-white rounded-2xl w-full max-w-sm border border-slate-200 shadow-2xl overflow-hidden flex flex-col max-h-[85vh]">
+            <div class="px-4 py-3 bg-slate-50 border-b border-slate-100 flex justify-between items-center shrink-0">
+                <div class="flex items-center gap-2">
+                    <span id="modalBadgeSiglas" class="px-1.5 py-0.5 bg-slate-200 text-slate-700 text-[10px] font-black font-mono rounded">RM</span>
+                    <h2 id="modalTitle" class="text-sm font-black text-slate-800 tracking-tight truncate max-w-[200px]">Detalle del Ramal</h2>
+                </div>
+                <button type="button" id="btnCerrarModal" class="p-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-400 hover:text-slate-600 transition-colors cursor-pointer focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div id="modalBody" class="p-4 space-y-3 overflow-y-auto flex-1 bg-slate-50/30"></div>
+        </div>
+    </div>
+
+    <!-- MODAL DE RECORRIDO DEL TREN (Línea de tiempo de paradas en vivo) -->
+    <div id="recorridoModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-white rounded-2xl w-full max-w-sm border border-slate-200 shadow-2xl overflow-hidden flex flex-col max-h-[80vh]">
+            <div class="px-4 py-3 bg-slate-50 border-b border-slate-100 flex justify-between items-center shrink-0">
+                <div class="flex items-center gap-2">
+                    <span class="px-1.5 py-0.5 bg-blue-600 text-white text-[10px] font-black font-mono rounded">IT</span>
+                    <h2 id="recorridoModalTitle" class="text-sm font-black text-slate-800 tracking-tight truncate max-w-[200px]">Itinerario del Tren</h2>
+                </div>
+                <button type="button" id="btnCerrarRecorridoModal" class="p-1 bg-white hover:bg-slate-100 border border-slate-200 rounded-lg text-slate-400 hover:text-slate-600 transition-colors cursor-pointer focus:outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            <div id="recorridoModalBody" class="p-4 space-y-3 overflow-y-auto flex-1 bg-slate-50/30 no-scrollbar"></div>
+        </div>
+    </div>
+
+    <!-- MODAL ACERCA DE -->
+    <div id="aboutModal" class="fixed inset-0 bg-slate-900/40 backdrop-blur-xs flex items-center justify-center p-4 z-50 hidden animate-in fade-in duration-150">
+        <div class="bg-white rounded-2xl w-full max-w-xs p-4 border border-slate-200 shadow-2xl space-y-3 animate-in zoom-in-95 duration-150">
+            <div class="flex flex-col items-center text-center space-y-2">
+                <div class="bg-blue-50 p-2.5 rounded-xl text-blue-600 border border-blue-100/60 shadow-3xs">
+                    <svg xmlns="http://www.w3.org/2000/xl" class="h-6 w-6" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v7a2 2 0 002 2h1v2a1 1 0 001.6.8l2.4-1.8h2l2.4 1.8a1 1 0 001.6-.8v-2h1a2 2 0 002-2V6a2 2 0 00-2-2H4zm2 3a1 1 0 100 2h8a1 1 0 100-2H6zm0 4a1 1 0 100 2h1a1 1 0 100-2H6zm5 0a1 1 0 100 2h1a1 1 0 100-2H11z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+                <h3 class="text-base font-black text-slate-800 tracking-tight">TrenMel</h3>
+            </div>
+            <div class="space-y-2 text-sm text-slate-600 font-semibold leading-relaxed">
+                <p>Esta aplicación permite consultar las carteleras digitales de arribos de trenes en tiempo real para la red ferroviaria del AMBA.</p>
+                <p>Diseñada con arquitectura híbrida y geolocalización inteligente por proximidad, provee datos de andenes, sentidos de viaje, estados operativos de las líneas ferroviarias y permite compartir alertas de viaje de manera directa.</p>
+            </div>
+            <div class="flex justify-between items-center pt-2.5 border-t border-slate-100 text-[10px] font-bold text-slate-400">
+                <span>Desarrollo Diego Melita powered by IA</span>
+                <span class="bg-slate-100 text-slate-500 px-1.5 py-0.5 rounded-md font-mono">v1.0</span>
+            </div>
+            <button type="button" id="btnCerrarAbout" class="w-full mt-1 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold rounded-xl transition-colors cursor-pointer focus:outline-none">
+                Entendido
+            </button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="constantes.js"></script>
+    <script src="api.js"></script>
+    <script src="ui.js"></script>
+</body>
+</html>
